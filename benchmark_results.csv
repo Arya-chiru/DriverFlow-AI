@@ -1,0 +1,5 @@
+Algorithm,Assigned,Expected Completed,Driver Income,Company Expense,Driver Loss,Loss per Booking
+Nearest Driver,64,56.77,15718.06,34.96,71.94,1.12
+Greedy Allocation,65,57.2,16045.71,34.9,66.58,1.02
+Fixed Compensation + MILP,85,71.62,20133.73,34.97,125.7,1.48
+DriverFlow AI,88,73.69,20961.63,34.76,129.73,1.47
