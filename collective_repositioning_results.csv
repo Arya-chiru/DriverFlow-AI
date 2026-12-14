@@ -1,0 +1,6 @@
+Location,Existing Drivers,Assigned Drivers,Booking Probability,Total Relocation Cost,Expected Zone Value
+Park Street,24,0,,0,0.0
+New Town,6,7,57.68180603252755,175,501.76332563783603
+Salt Lake,12,12,34.84102921630961,0,700.7645888334785
+Ballygunge,4,1,57.24765043902165,60,35.95278690084419
+Alipore,3,0,,0,0.0
