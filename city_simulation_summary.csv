@@ -1,0 +1,5 @@
+Strategy,Assigned,Completed,Cancelled,Net Driver Income,Relocation Expense,Company Expense,Cancellation Loss,Drivers With Loss
+All Stay,5.875,4.455,1.42,984.775,0.0,8.86,17.72,0.886
+Independent,8.002,6.045,1.957,836.07,500.0,12.24,24.48,13.222
+Collective,9.487,7.219,2.268,1361.91,235.0,13.92,27.84,4.383
+Fair DriverFlow,9.393,7.125,2.268,1376.185,200.0,13.92,27.84,4.433
